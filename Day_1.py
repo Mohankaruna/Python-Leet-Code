@@ -24,14 +24,14 @@ class Solution:
 - `result.append(total)`: Stores the updated cumulative sum.
 - `return result`: Returns the final running sum array.
 
-## 4. Official LeetCode Problem
+## 3. Official LeetCode Problem
 
 - **Problem ID:** 1480
 - **Problem Name:** Running Sum of 1d Array
 - **Difficulty:** Easy
 - **URL:** https://leetcode.com/problems/running-sum-of-1d-array/
 
-## 5. Explanation of My Approach
+## 4. Explanation of My Approach
 
 1. Initialize a variable `total` with zero.
 2. Create an empty list called `result`.
