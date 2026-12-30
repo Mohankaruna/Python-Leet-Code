@@ -24,12 +24,6 @@ class Solution:
 - `result.append(total)`: Stores the updated cumulative sum.
 - `return result`: Returns the final running sum array.
 
-## 3. Imports and Function Definition
-
-- Import: `from typing import List`
-- Class: `Solution`
-- Function: `runningSum(nums)`
-
 ## 4. Official LeetCode Problem
 
 - **Problem ID:** 1480
@@ -37,15 +31,7 @@ class Solution:
 - **Difficulty:** Easy
 - **URL:** https://leetcode.com/problems/running-sum-of-1d-array/
 
-## 5. Concepts Used
-
-- Python Lists
-- For Loops
-- Accumulator Variables
-- List Indexing
-- append() Method
-
-## 6. Explanation of My Approach
+## 5. Explanation of My Approach
 
 1. Initialize a variable `total` with zero.
 2. Create an empty list called `result`.
@@ -53,41 +39,3 @@ class Solution:
 4. Add each element to the cumulative total.
 5. Append the updated total to the result list.
 6. Return the result list containing all running sums.
-
-## 7. Expected Output
-
-**Example 1:**
-
-Input:
-```python
-nums = [1, 2, 3, 4]
-```
-
-Output:
-```python
-[1, 3, 6, 10]
-```
-
-**Example 2:**
-
-Input:
-```python
-nums = [1, 1, 1, 1, 1]
-```
-
-Output:
-```python
-[1, 2, 3, 4, 5]
-```
-
-**Example 3:**
-
-Input:
-```python
-nums = [3, 1, 2, 10, 1]
-```
-
-Output:
-```python
-[3, 4, 6, 16, 17]
-```
